@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E2F56"/>
+      <stop offset="100%" stop-color="#071930"/>
+    </linearGradient>
+    <linearGradient id="swooshGrad" x1="76" y1="312" x2="365" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#84cc16"/>
+      <stop offset="50%" stop-color="#76bc21"/>
+      <stop offset="100%" stop-color="#65a30d"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="95" y1="295" x2="430" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#009fe3"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" stroke="#1e4976" stroke-width="4" opacity="0.65"/>
+  <path d="M 68 320 Q 158 305 232 246 Q 292 198 362 182" stroke="#94a3b8" stroke-width="3.5" stroke-dasharray="10 7" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 92 308 C 138 274 202 208 302 176 C 340 165 370 169 365 172 C 340 179 262 198 198 242 C 158 270 124 295 92 308 Z" fill="url(#swooshGrad)"/>
+  <text x="98" y="298" fill="url(#textGrad)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-style="italic" font-size="104" letter-spacing="-3">Seikou</text>
+  <text x="276" y="334" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="32" letter-spacing="0.5">seat cover</text>
+  <rect x="146" y="382" width="220" height="44" rx="22" fill="#0ea5e9" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="256" y="411" text-anchor="middle" fill="#e0f2fe" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="22" letter-spacing="3">HRGA PORTAL</text>
+</svg>

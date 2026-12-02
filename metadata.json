@@ -1,0 +1,8 @@
+{
+  "name": "HRGA PT Seikou Seat Cover",
+  "description": "Sistem Layanan Mandiri HR & General Affairs PT Seikou Seat Cover - Pengajuan Cuti, Susu, ATK, Kendaraan, Obat, dan Lembur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
